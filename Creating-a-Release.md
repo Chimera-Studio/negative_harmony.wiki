@@ -1,8 +1,14 @@
 Before creating a **New Release** you MUST increment the following properties
 
 ## Prepare Release
+### Repository
+`./package.json`
+```
+"version": "x.x.x",
+```
+
 ### Android
-`android/app/build.gradle`
+`./android/app/build.gradle`
 ```
 versionCode x
 versionName "x.x.x"
